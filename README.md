@@ -1,0 +1,1 @@
+I built this in 2024 to practice browser automation with Python and Selenium. I used WebDriver and explicit waits to explore a cryptocurrency site's withdrawal flow. I stopped the experiment when it reached the site's CAPTCHA step.DONE
